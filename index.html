@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>منصور الحبردي | Digital Mechanical Systems Engineer</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     
     <link rel="stylesheet" href="css/style.css">
     
-    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
     
     <style>
         :root {
@@ -97,6 +98,8 @@
         ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
         ::-webkit-scrollbar-thumb:hover { background: var(--accent-blue); }
     </style>
+    <!-- ملف ثابت بدل سكربت كان يتحمّل من موقع ثاني. لو أضفت كلاس جديد من Tailwind لازم ينضاف هنا -->
+    <link rel="stylesheet" href="css/tailwind.css">
 </head>
 <body class="min-h-screen">
 
@@ -185,7 +188,7 @@
                     <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center text-blue-500 text-3xl">
                         <i class="fas fa-compass"></i>
                     </div>
-                    <a href="https://mansouer-dev.github.io/Engineering-Guide/" target="_blank" class="text-blue-400 hover:text-white transition-all text-xl bg-white/5 p-3 rounded-full">
+                    <a href="https://mansouer-dev.github.io/Engineering-Guide/" target="_blank" rel="noopener" class="text-blue-400 hover:text-white transition-all text-xl bg-white/5 p-3 rounded-full">
                         <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -268,7 +271,7 @@
             </div>
 
             <div class="cv-button-card glass-effect p-8 rounded-[2.5rem] flex flex-col items-center group cursor-pointer" 
-                 onclick="window.open('https://drive.google.com/drive/folders/1z0_lBwvyDyC33t9STbgaBldUM4d82WWS', '_blank')">
+                 onclick="window.open('https://drive.google.com/drive/folders/1z0_lBwvyDyC33t9STbgaBldUM4d82WWS', '_blank', 'noopener')">
                 <div class="w-16 h-16 bg-blue-600/10 rounded-2xl flex items-center justify-center text-blue-500 mb-4 border border-blue-500/20 group-hover:scale-110 transition-transform">
                     <i class="fab fa-google-drive text-3xl"></i>
                 </div>
@@ -287,9 +290,9 @@
         </div>
         
         <div class="flex justify-center gap-12 items-center">
-            <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" target="_blank" class="text-gray-500 hover:text-[#0077b5] text-4xl transition-all"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#0077b5] text-4xl transition-all"><i class="fab fa-linkedin"></i></a>
             <a href="mailto:m0556579174@gmail.com" class="text-gray-500 hover:text-red-400 text-4xl transition-all"><i class="fas fa-envelope"></i></a>
-            <a href="https://wa.me/966556579174" target="_blank" class="text-gray-500 hover:text-[#25D366] text-4xl transition-all"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://wa.me/966556579174" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#25D366] text-4xl transition-all"><i class="fab fa-whatsapp"></i></a>
         </div>
     </section>
 
@@ -339,10 +342,10 @@
                         <h1>MANSOUR AL-HABARDI</h1>
                         <div class="job-title">Mechanical Engineering | 3D Printing & Mechanical Design</div>
                         <div class="contact">
-                            m0556579174@gmail.com | +966 556579174 | Qassim, Saudi Arabia | <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" style="color:#000; text-decoration:underline;" target="_blank">linkedin.com/in/mansour-al-habardi</a>
+                            m0556579174@gmail.com | +966 556579174 | Qassim, Saudi Arabia | <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" style="color:#000; text-decoration:underline;" target="_blank" rel="noopener">linkedin.com/in/mansour-al-habardi</a>
                         </div>
                         <div class="qr-code-zone">
-                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.linkedin.com/in/mansour-al-habardi-a61365359" alt="LinkedIn QR">
+                            <img src="${new URL('assets/docs/images/linkedin-qr.svg', location.href)}" alt="LinkedIn QR">
                         </div>
                     </header>
                     <section>
@@ -479,10 +482,10 @@
                         <h1>منصور الحبردي</h1>
                         <div class="job-title">هندسة ميكانيكية | طباعة ثلاثية الأبعاد وتصميم ميكانيكي</div>
                         <div class="contact">
-                            m0556579174@gmail.com | +966 556579174 | القصيم، المملكة العربية السعودية | <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" style="color:#000; text-decoration:underline;" target="_blank">linkedin.com/in/mansour-al-habardi</a>
+                            m0556579174@gmail.com | +966 556579174 | القصيم، المملكة العربية السعودية | <a href="https://www.linkedin.com/in/mansour-al-habardi-a61365359" style="color:#000; text-decoration:underline;" target="_blank" rel="noopener">linkedin.com/in/mansour-al-habardi</a>
                         </div>
                         <div class="qr-code-zone">
-                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.linkedin.com/in/mansour-al-habardi-a61365359" alt="LinkedIn QR">
+                            <img src="${new URL('assets/docs/images/linkedin-qr.svg', location.href)}" alt="LinkedIn QR">
                         </div>
                     </header>
                     <section>
